@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Local MLflow tracking artifacts
+mlruns/
+mlartifacts/
+mlflow.db
+
+# Raw dataset (keep download instructions in README instead)
+data/*.csv
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
