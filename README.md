@@ -1,6 +1,6 @@
 # Telco Customer Churn API (End-to-End MLOps)
 
-![CI](https://github.com/<your-username>/telco-churn-api/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/jorgeolmedo/telco-churn-api/actions/workflows/ci.yml/badge.svg)
 
 An end-to-end machine learning engineering project that trains an **XGBoost** churn classifier, tracks experiments and registers models with **MLflow**, serves real-time predictions via **FastAPI** with strict **Pydantic** validation, runs automated tests with **pytest**, and ships inside a **Docker** container verified by **GitHub Actions CI**.
 
@@ -31,7 +31,7 @@ Quality & Delivery
 ---
 
 ## Project Structure
-telco-churn-api/
+```telco-churn-api/
 ├── .github/workflows/
 │   └── ci.yml                  # Automated pytest + Docker build checks
 ├── data/                       # Kaggle CSV goes here (gitignored)
@@ -48,4 +48,4 @@ telco-churn-api/
 ├── Dockerfile
 ├── pyproject.toml
 ├── README.md
-└── uv.lock
+└── uv.lock```
