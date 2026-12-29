@@ -17,8 +17,10 @@ RUN uv sync --frozen --no-dev --no-install-project
 COPY src/ ./src/
 COPY models/ ./models/
 
+#ENV
+ENV PYTHONPATH=/app/src
 # Expose the port FastAPI runs on
 EXPOSE 8000
 
 # Run FastAPI with uvicorn inside the uv environment
-CMD ["uv", "run", "--no-sync", "uvicorn", "src.app:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uv", "run", "--no-sync", "uvicorn", "telco_churn_api.app:app", "--host", "0.0.0.0", "--port", "8000"]
